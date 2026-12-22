@@ -9,6 +9,8 @@ const DEFAULT_CONFIG_TEXT = `{
   "font": "monospace",
   "fontSize": "0.9rem",
   "caretColor": "white",
+
+  "defaultColor": "white",
   
   "fontColor": "#000000",
   
@@ -20,10 +22,14 @@ const DEFAULT_CONFIG_TEXT = `{
   "combarBg": "black",
   "combarColor": "white",
 
-  "outlineThickness": "2px",
-  "outlineColor": "black",
+  "toolbarBg": "rgb(111, 63, 166)",
+
+  "borderThickness": "3px",
+  "borderColor": "#40156e",
   // none, dotted, dashed, solid, double, groove, ridge, inset, outset
-  "outlineStyle": "none"
+  "borderStyle": "solid",
+
+  "cornerRounding": "5px"
 }`;
 
 const DEFAULT_CONFIG = parse(DEFAULT_CONFIG_TEXT);

@@ -8,8 +8,23 @@
     <script type="module" src="src/main.ts"></script>
   </head>
   <body>
+    <div id="toolbar">
+      <button id="add">+</button>
+      <button id="remove">-</button>
+      <button id="hide">⬓</button>
+    </div>
     <div class="workspace" id="workspace">
       <p id="com-bar" contenteditable="plaintext-only"></p>
+      <div class="grid-wrapper">
+        <div class="grid-stack" id="grid-stack">
+          <div class="grid-stack-item" gs-w="5" gs-h="5">
+            <div class="grid-stack-item-content">Item</div>
+          </div>
+          <div class="grid-stack-item">
+            <div class="grid-stack-item-content">Item</div>
+          </div>
+        </div>
+      </div>
     </div>
   </body>
 </html>
