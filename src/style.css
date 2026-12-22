@@ -1,0 +1,55 @@
+* {
+  font-family: var(--font, monospace);
+  font-size: var(--font-size, 0.9rem);
+  caret-color: var(--caret-color, white);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-color, rgb(34, 0, 62));
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+}
+
+#workspace {
+  color: var(--font-color, black);
+  display: flex;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+}
+
+#com-bar {
+  padding-left: var(--combar-left, 7px);
+  padding-right: var(--combar-right, 7px);
+  text-align: var(--combar-align, left);
+  margin: 0;
+  position: absolute;
+  display: none;
+  bottom: 0px;
+  line-height: var(--combar-height, 3);
+  width: 100%;
+  align-items: center;
+  background-color: var(--combar-bg, black);
+  color: var(--combar-color, white);
+}
+
+#com-bar:focus:not(:focus-visible) {
+  outline: none;
+}
+
+#com-bar:focus-visible {
+  outline: var(--outline-thickness, 2px) var(--outline-color, white) var(--outline-style, solid);
+}

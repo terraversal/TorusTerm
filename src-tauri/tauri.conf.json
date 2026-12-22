@@ -14,7 +14,11 @@
     "windows": [
       {
         "title": "torusterm",
-        "maximized": true
+        "maximized": true,
+        "center": true,
+        "decorations": false,
+        "transparent": false,
+        "shadow": true
       }
     ],
     "security": {
@@ -31,5 +35,10 @@
       "icons/icon.icns",
       "icons/icon.ico"
     ]
+  },
+  "plugins": {
+    "fs": {
+      "requireLiteralLeadingDot": false
+    }
   }
 }
